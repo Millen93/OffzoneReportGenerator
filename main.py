@@ -53,6 +53,6 @@ for issueMarkdownPath in glob("./issues/*.md"):
     issue = pythonify(issueMarkdown)
     project['issues'][issue['name']] = issue
 
-doc = DocxTemplate("/mnt/c/Users/User27019818/Downloads/template.docx")
+doc = DocxTemplate("template.docx")
 doc.render(project)
 doc.save("output.docx")
